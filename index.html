@@ -66,6 +66,7 @@
   .tbtn.sw.on{background:#fff;border-color:var(--c);box-shadow:0 0 0 2px var(--c) inset}
   .tbtn.wd span{display:block;border-radius:50%;background:var(--cur,#151a22)}
   .sendbtn{height:40px;padding:0 18px;margin-left:auto}
+  @media (max-width:420px){.tbrow{gap:2px}.tbtn{width:35px}.tbsep{margin:0 2px}.sendbtn{padding:0 12px}.dbar{padding-left:6px;padding-right:6px}}
   .done{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;background:var(--bg)}
   .check{width:64px;height:64px;border-radius:50%;background:#e3f4e8;color:var(--ok);display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
   .check svg{width:34px;height:34px}
@@ -144,7 +145,7 @@ const CONFIG = {
 /* ===================================================================== */
 
 const COLORS = [
-  {c:"#d62828", n:"Rot"}, {c:"#1d4ed8", n:"Blau"}, {c:"#151a22", n:"Schwarz"}, {c:"#15803d", n:"Grün"}
+  {c:"#d62828", n:"Rot"}, {c:"#1d4ed8", n:"Blau"}, {c:"#151a22", n:"Schwarz"}, {c:"#15803d", n:"Grün"}, {c:"#f07c00", n:"Orange"}
 ];
 const WIDTHS = [{w:0.004, n:"Dünn"}, {w:0.008, n:"Mittel"}, {w:0.014, n:"Dick"}];
 
