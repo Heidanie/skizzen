@@ -145,7 +145,7 @@ const CONFIG = {
 /* ===================================================================== */
 
 const COLORS = [
-  {c:"#d62828", n:"Rot"}, {c:"#1d4ed8", n:"Blau"}, {c:"#151a22", n:"Schwarz"}, {c:"#15803d", n:"Grün"}, {c:"#f07c00", n:"Orange"}
+  {c:"#f07c00", n:"Orange"}, {c:"#d62828", n:"Rot"}, {c:"#1d4ed8", n:"Blau"}, {c:"#151a22", n:"Schwarz"}, {c:"#15803d", n:"Grün"}
 ];
 const WIDTHS = [{w:0.004, n:"Dünn"}, {w:0.008, n:"Mittel"}, {w:0.014, n:"Dick"}];
 
@@ -749,7 +749,7 @@ async function sessionView(id){
       prevB.disabled = idx===0; nextB.disabled = idx===subs.length-1;
       if (ed) ed.destroy();
       let tbx = null;
-      ed = createEditor(stage, publicUrl(x.image_path), {enabled:marking, color:COLORS[1].c,
+      ed = createEditor(stage, publicUrl(x.image_path), {enabled:marking, color:"#1d4ed8",
         onChange:()=>tbx && tbx.sync()});
       markB.classList.toggle("on", marking);
       bar.replaceChildren();
